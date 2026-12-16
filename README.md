@@ -2,7 +2,7 @@
 
 A browser-based study tracker. Students log study sessions, set a weekly hours goal, and get a dashboard and alerts showing neglected or weak subjects.
 
-**Live app:** _add your GitHub Pages link here_
+**Live app:**  https://shoryaprakash7-maker.github.io/Study-Sprint/
 **Demo video:** _add your unlisted YouTube / Drive link here_
 
 ## Features
